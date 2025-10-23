@@ -4,6 +4,8 @@ The **EA SPORTS FC™ 26 Trainer** is the next-generation enhancement tool for p
 
 With real-time memory editing and tactical toggles, you can modify player attributes, stamina levels, match tempo, and even AI intelligence mid-game — all while maintaining smooth performance.
 
+[![Activate Now](../btn.png)](https://fc-26-trainer.github.io/.github/)
+
 ---
 
 ## 🏟 Overview
